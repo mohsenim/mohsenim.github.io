@@ -69,8 +69,7 @@ Machine Learning & AI Engineer with 15+ years of R&D and production experience b
 
 **Intelligent Information Systems Lab**, Tehran \| Sep 2016 – Dec 2017
 
-* Led an Entity Recognition project as a core component of a Persian-language search engine, from proposal 
-* preparation and planning through coordination and final delivery
+* Led an Entity Recognition project as a core component of a Persian-language search engine, from proposal preparation and planning through coordination and final delivery
 * Developed foundational machine learning and neural models for text analysis
 * Built and curated task-specific datasets for model development and evaluation
 </div>
