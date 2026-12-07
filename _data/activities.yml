@@ -1,3 +1,31 @@
+- name: "GPU Capacity & Quantization: the Format Matters for LLM Inference"
+  description: >
+    GGUF is well suited to CPU/hybrid setups, but when used for quantization and served through
+    vLLM, it uses the GPU inefficiently. Keeping the same model, GPU and vLLM setup but replacing
+    GGUF Q4_K_M with 4-bit AWQ increased SLO-compliant capacity from about 30 to 240 active users.
+  link: /gpu-capacity-quantization-format/
+  icon: fas fa-fw fa-microchip
+  tech:
+    - Quantization
+    - vLLM
+    - AWQ
+    - GGUF
+    - LLMOps
+
+- name: "Benchmarking Self-Hosted LLMs: From GPU Saturation to SLO-Based Capacity Planning"
+  description: >
+    Benchmarking GPU capacity to identify the most cost-effective GPU that meets customer SLO
+    requirements for private LLM deployments, using an end-to-end LLMOps monitoring and
+    benchmarking pipeline built with llama.cpp, vLLM, Prometheus, GuideLLM and Grafana.
+  link: /benchmarking-self-hosted-llms/
+  icon: fas fa-fw fa-gauge-high
+  tech:
+    - LLMOps
+    - vLLM
+    - GPU Benchmarking
+    - Capacity Planning
+    - Observability
+
 - name: Job Failure Investigation Agent for Databricks
   description: >
     I built an open-source agent that investigates failed Databricks jobs. It runs inside the
