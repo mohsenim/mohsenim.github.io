@@ -86,17 +86,17 @@
     - OpenTelemetry
     - Tracing
 
-- name: Data Access Layer Abstraction with Apache Spark
-  description: >
-    How do you build data processing systems that serve multiple customers with varying storage,
-    compute, and scaling needs without rewriting your core logic each time? I show how Apache
-    Spark can be used as an abstraction layer for data access.
-  link: /spark-data-access-layer/
-  icon: fas fa-fw fa-layer-group
-  tech:
-    - Spark
-    - PySpark
-    - SQLAlchemy
+# - name: Data Access Layer Abstraction with Apache Spark
+#   description: >
+#     How do you build data processing systems that serve multiple customers with varying storage,
+#     compute, and scaling needs without rewriting your core logic each time? I show how Apache
+#     Spark can be used as an abstraction layer for data access.
+#   link: /spark-data-access-layer/
+#   icon: fas fa-fw fa-layer-group
+#   tech:
+#     - Spark
+#     - PySpark
+#     - SQLAlchemy
 
 # - name: Time Series Forecasting — Continuous Ranked Probability Score (CRPS)
 #   description: >
